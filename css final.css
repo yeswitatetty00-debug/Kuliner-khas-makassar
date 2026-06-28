@@ -1,0 +1,340 @@
+/* =========================================
+   ROOT VARIABLES
+========================================= */
+:root {
+  --cinnamon: #b5451b;
+  --ember: #e07844;
+  --turmeric: #ffd54f;
+  --cream: #fdf6ed;
+  --charcoal: #1a1208;
+  --stone: #6b5c4e;
+  --white: #ffffff;
+
+  --radius: 14px;
+  --shadow: 0 8px 32px rgba(26, 18, 8, 0.1);
+
+  --ff-display: "Playfair Display", serif;
+  --ff-body: "Plus Jakarta Sans", sans-serif;
+}
+
+/* =========================================
+   RESET
+========================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--ff-body);
+  background-color: var(--cream);
+  color: var(--charcoal);
+  scroll-behavior: smooth;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--ff-display);
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+.navbar {
+  background: var(--charcoal);
+  padding: 15px 0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+
+.navbar-brand {
+  font-family: var(--ff-display);
+  font-size: 1.7rem;
+  color: var(--turmeric) !important;
+}
+
+.navbar-brand span {
+  color: var(--ember);
+}
+
+.nav-link {
+  color: #d9cfc5 !important;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--turmeric) !important;
+}
+
+.btn-reservasi {
+  background: var(--ember);
+  color: var(--white) !important;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-reservasi:hover {
+  background: var(--cinnamon);
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.badge-tag {
+  display: inline-block;
+  background: var(--turmeric);
+  color: var(--charcoal);
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.section-header p {
+  color: var(--stone);
+  max-width: 600px;
+  margin: auto;
+}
+
+/* =========================================
+   MENU SECTION
+========================================= */
+#menu {
+  padding: 100px 0;
+  background: var(--cream);
+}
+
+.menu-card {
+  background: white;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: 0.3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.menu-card-body {
+  padding: 20px;
+}
+
+.menu-card-body h5 {
+  margin-bottom: 10px;
+}
+
+.menu-card-body p {
+  color: var(--stone);
+  font-size: 0.9rem;
+}
+
+.price-tag {
+  color: var(--cinnamon);
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* =========================================
+   ABOUT SECTION
+========================================= */
+#tentang {
+  padding: 100px 0;
+}
+
+.about-img {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.about-badge {
+  display: inline-block;
+  background: var(--turmeric);
+  color: var(--charcoal);
+  padding: 8px 18px;
+  border-radius: 30px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.about-text h2 {
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: var(--stone);
+  line-height: 1.8;
+}
+
+/* =========================================
+   FAQ
+========================================= */
+#faq {
+  padding: 100px 0;
+  background: white;
+}
+
+.accordion-button {
+  font-family: var(--ff-display);
+  font-size: 1.1rem;
+}
+
+.accordion-button:not(.collapsed) {
+  background: transparent;
+  color: var(--cinnamon);
+}
+
+.accordion-body {
+  color: var(--stone);
+  line-height: 1.8;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+footer {
+  background: var(--charcoal);
+  color: #c8b9aa;
+  padding: 60px 0 20px;
+}
+
+footer h5,
+footer h6 {
+  color: var(--turmeric);
+  margin-bottom: 15px;
+}
+
+footer p,
+footer a {
+  color: #c8b9aa;
+}
+
+footer a:hover {
+  color: var(--turmeric);
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 30px;
+  padding-top: 20px;
+  text-align: center;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media (max-width: 992px) {
+  .carousel-caption h2 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-item {
+    height: 450px;
+  }
+
+  .carousel-caption {
+    left: 5%;
+    right: 5%;
+  }
+
+  .carousel-caption h2 {
+    font-size: 1.8rem;
+  }
+
+  .carousel-caption p {
+    font-size: 0.9rem;
+  }
+
+  .section-header h2 {
+    font-size: 2rem;
+  }
+}
+
+/* =========================================
+   HOMEPAGE: HERO / FEATURES / GALLERY
+========================================= */
+.hero {
+  padding: 80px 0;
+}
+
+.hero .hero-text h1 {
+  font-size: 2.6rem;
+  margin-bottom: 18px;
+}
+
+.hero .hero-text .lead {
+  color: var(--stone);
+  margin-bottom: 20px;
+}
+
+.hero-image img {
+  max-width: 100%;
+}
+
+.features .card {
+  background: transparent;
+}
+
+.highlight {
+  background: linear-gradient(90deg, rgba(181, 69, 27, 0.95), rgba(224, 120, 68, 0.95));
+}
+
+.highlight .btn-light {
+  background: var(--cream);
+  color: var(--charcoal);
+  font-weight: 700;
+}
+
+.gallery img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Theme adjust for primary button to match brand */
+.btn-primary {
+  background: var(--cinnamon) !important;
+  border-color: var(--cinnamon) !important;
+}
+.btn-primary:hover {
+  background: var(--ember) !important;
+  border-color: var(--ember) !important;
+}
